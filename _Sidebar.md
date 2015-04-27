@@ -1,4 +1,4 @@
-<p><strong>ABOUT SNOWPLOW</strong></p>
+<p><strong>ABOUT PROJECT</strong></p>
 
 <p><strong>Introduction</strong></p>
 
@@ -114,14 +114,39 @@
 	</li>
 </ul>
 
-<p><strong>External resources</strong>  </p>
+<p><strong>Use Cases</strong></p>
 
 <ul>
-<li>
-<a href="http://snowplowanalytics.com">Snowplow Analytics website</a><br>
-</li>
-<li>
-<a href="http://www.keplarllp.com/blog/category/snowplow">Snowplow on the Keplar blog</a><br>
-</li>
-<li><a href="https://groups.google.com/forum/#!forum/snowplow-user">Snowplow Google Group</a></li>
+	<li>
+		<a href="Scenarios">Scenarios</a><br>
+	</li>
+	<li>
+		<a href="Use Cases">Use Cases</a><br>
+	</li>
 </ul>
+
+<p><strong>Mock-ups</strong></p>
+
+<ul>
+	<li>
+		<a href="Website-Mock-ups">Website Mock-ups</a><br>
+	</li>
+	<li>
+		<a href="Android-Mock-ups">Android Mock-ups</a><br>
+	</li>
+</ul>
+
+<p><strong>Diagrams</strong></p>
+
+<ul>
+	<li>
+		<a href="Class-Diagrams">Class Diagrams</a><br>
+	</li>
+	<li>
+		<a href="Sequence-Diagrams">Sequence Diagrams</a><br>
+	</li>
+</ul>
+
+<p><strong><a href="Test-Cases">Test Cases</a></strong></p>
+
+<p><strong><a href="Project-Plan">Project Plan</a></strong></p>

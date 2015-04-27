@@ -40,15 +40,26 @@
 	</li>
 </ul>
 
-<p><strong>Thanks</strong></p>
+<p><strong>Research Topics</strong></p>
 
 <ul>
-<li>Sponsors<br>
-</li>
-<li><a href="Software-and-services-thanks">Software and services</a></li>
-<li>
-<a href="Our-contributors">Contributors</a><br>
-</li>
+	<li>
+		<a href="Crowdsourcing-Application">Crowdsourcing Application</a><br>
+	</li>
+	<li>
+		<a href="Semantic-Tagging-and-Searching">Semantic Tagging and Searching</a><br>
+	</li>
+	<li>
+		<a href="Building-Android-Application">Building Android Application</a><br>
+	</li>
+</ul>
+
+<p><strong>Meeting Notes</strong></p>
+
+<ul>
+	<li>
+		<a href="Meeting 1">Meeting 1 (February 20, 2015)</a><br>
+	</li>
 </ul>
 
 <p><strong>External resources</strong>  </p>

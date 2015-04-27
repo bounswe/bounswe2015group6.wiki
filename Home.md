@@ -4,57 +4,155 @@
 
 ## **Meeting Notes** ##
 
-  * [Meeting 1 (February 20, 2015)](Meeting1.md)
-  * [Meeting 2 (March 6, 2015)](Meeting2.md)
-  * [Meeting 3 (March 8, 2015)](Meeting3.md)
-  * [Meeting 4 (March 13, 2015)](Meeting4.md)
-  * [Meeting 5 (March 18,2015)](Meeting5.md)
-  * [Meeting 6 (March 23,2015)](Meeting6.md)
+<ul>
+	<li>
+		<a href="Meeting-1-(February-20,-2015)">Meeting 1 (February 20, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Meeting-2-(March-6,-2015)">Meeting 2 (March 6, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Meeting-3-(March-8,-2015)">Meeting 3 (March 8, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Meeting-4-(March-13,-2015)">Meeting 4 (March 13, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Meeting-5-(March-18,-2015)">Meeting 5 (March 18, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Meeting-6-(March-23,-2015)">Meeting 6 (March 23, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Meeting-7-(March-29,-2015)">Meeting 7 (March 29, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Meeting-8-(April-26,-2015)">Meeting 8 (April 26, 2015)</a><br>
+	</li>
+</ul>
+
 ## **Customer Meeting Notes** ##
 
-  * [Customer Meeting 1 (March 4, 2015)](CustomerMeeting1.md)
-  * [Customer Meeting 2 (March 17, 2015)](CustomerMeeting2.md)
-  * [Customer Meeting 3 (March 18, 2015)](CustomerMeeting3.md)
-  * [Customer Meeting 4 (March 25, 2015)](CustomerMeeting4.md)
+<ul>
+	<li>
+		<a href="Customer-Meeting-1-(March-3,-2015)">Customer Meeting 1 (March 3, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Customer-Meeting-2-(March-17,-2015)">Customer Meeting 2 (March 17, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Customer-Meeting-3-(March-18,-2015)">Customer Meeting 3 (March 18, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Customer-Meeting-4-(March-25,-2015)">Customer Meeting 4 (March 25, 2015)</a><br>
+	</li>
+</ul>
 
 
 
 ## **Project Documentation** ##
-  * [User Stories](UserStories.md)
-  * [Domain Analysis](DomainAnalysis.md)
-  * [Requirements](Requirements.md)
-  * ## **Use Cases** ##
-    * [Scenarios](Scenarios.md)
-    * [Use Cases](UseCases.md)
-  * ## **Mock-ups** ##
-    * [Website Mock-ups](WebsiteMockups.md)
-    * [Android Mock-ups](AndroidMockups.md)
-  * ## **Diagrams** ##
-    * [Class Diagram](ClassDiagram.md)
-    * [Sequence Diagrams](SequenceDiagrams.md)
+<ul>
+	<li>
+		<a href="User-Stories">User Stories</a><br>
+	</li>
+	<li>
+		<a href="Domain-Analysis">Domain Analysis</a><br>
+	</li>
+	<li>
+		<a href="Requirements">Requirements</a><br>
+	</li>
+</ul>
+
+## **Use Cases** ##
+<ul>
+	<li>
+		<a href="Scenarios">Scenarios</a><br>
+	</li>
+	<li>
+		<a href="Use Cases">Use Cases</a><br>
+	</li>
+</ul>
+
+## **Mock-ups** ##
+
+<ul>
+	<li>
+		<a href="Website-Mock-ups">Website Mock-ups</a><br>
+	</li>
+	<li>
+		<a href="Android-Mock-ups">Android Mock-ups</a><br>
+	</li>
+</ul>
+
+## **Diagrams** ##
+<ul>
+	<li>
+		<a href="Class-Diagrams">Class Diagrams</a><br>
+	</li>
+	<li>
+		<a href="Sequence-Diagrams">Sequence Diagrams</a><br>
+	</li>
+</ul>
+
 ## **Research Topics** ##
 
-  * [Crowdsourcing Application](CrowdsourcingApplication.md)
-  * [Semantic Tagging and Searching](SemanticTaggingandSearching.md)
-  * [Bulding Android Application](BuldingAndroidApplication.md)
+<ul>
+	<li>
+		<a href="Crowdsourcing-Application">Crowdsourcing Application</a><br>
+	</li>
+	<li>
+		<a href="Semantic-Tagging-and-Searching">Semantic Tagging and Searching</a><br>
+	</li>
+	<li>
+		<a href="Building-Android-Application">Building Android Application</a><br>
+	</li>
+</ul>
 
 ## **Communicator** ##
-  * [Hamza Öztürk](HamzaOzturk.md)
+<ul>
+	<li>
+		<a href="Hamza-Öztürk">Hamza Öztürk</a><br>
+	</li>
+</ul>
 
 
 ## **Group Members** ##
 
-  * [Berk Dilek](BerkDilek.md)
-  * [Beytüllah Yiğit](BeytullahYigit.md)
-  * [Emre Oral](EmreOral.md)
-  * [Evren Civelek](EvrenCivelek.md)
-  * [Hamza Öztürk](HamzaOzturk.md)
-  * [Mahmut Sami Yağmur](MahmutSamiYagmur.md)
-  * [Mert Even](MertEven.md)
-  * [Oguzhan Karaçakır](OguzhanKaracakir.md)
-  * [Rebecca Hao](RebeccaHao.md)
-  * [Serpil Kuzu](SerpilKuzu.md)
-  * [Sina Andaç Tan](SinaAndacTan.md)
+<ul>
+	<li>
+		<a href="Berk-Dilek">Berk Dilek</a><br>
+	</li>
+	<li>
+		<a href="Beytüllah-Yiğit">Beytüllah Yiğit</a><br>
+	</li>
+	<li>
+		<a href="Emre-Oral">Emre Oral</a><br>
+	</li>
+	<li>
+		<a href="Evren-Civelek">Evren Civelek</a><br>
+	</li>
+	<li>
+		<a href="Hamza-Öztürk">Hamza Öztürk</a><br>
+	</li>
+	<li>
+		<a href="Mahmut-Sami-Yağmur">Mahmut Sami Yağmur</a><br>
+	</li>
+	<li>
+		<a href="Mert-Even">Mert Even</a><br>
+	</li>
+	<li>
+		<a href="Oğuzhan-Karaçakır">Oğuzhan Karaçakır</a><br>
+	</li>
+	<li>
+		<a href="Rebecca-Hao">Rebecca Hao</a><br>
+	</li>
+	<li>
+		<a href="Sina-Andaç-Tan">Sina Andaç Tan</a><br>
+	</li>
+	<li>
+		<a href="Serpil-Kuzu">Serpil Kuzu</a><br>
+	</li>
+</ul>
 
 
 ## **Project Contributors** ##

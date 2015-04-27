@@ -4,6 +4,8 @@ _25.3.2015_, _18.00_
 ### Participants ###
   1. Rebecca Hao
   1. Hamza Öztürk
+
+
 **Customer:** Alp Kındıroğlu
 
 ### Meeting Activity ###

@@ -1,6 +1,6 @@
 <p><strong>ABOUT PROJECT</strong></p>
 
-<p><strong>Introduction</strong></p>
+<p><strong><a href="Home">Home</a></strong></p>
 
 <p><strong>Members</strong></p>
 

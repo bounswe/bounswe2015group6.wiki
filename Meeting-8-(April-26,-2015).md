@@ -4,8 +4,8 @@
 
   * Berk Dilek
   * Emre Oral
-  * Mahmut Sami Yağmur
   * Hamza Öztürk
+  * Mahmut Sami Yağmur
 
 # What We Did? #
 

@@ -6,7 +6,7 @@
 
 <ul>
 	<li>
-		<a href="Snowplow-overview">Berk Dilek</a><br>
+		<a href="Berk-Dilek">Berk Dilek</a><br>
 	</li>
 <li>
 <a class="internal present" href="/snowplow/snowplow/wiki/Technical-architecture">Technical architecture</a><br>

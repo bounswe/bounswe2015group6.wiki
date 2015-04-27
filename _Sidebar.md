@@ -8,15 +8,36 @@
 	<li>
 		<a href="Berk-Dilek">Berk Dilek</a><br>
 	</li>
-<li>
-<a class="internal present" href="/snowplow/snowplow/wiki/Technical-architecture">Technical architecture</a><br>
-</li>
-<li>
-<a class="internal present" href="/snowplow/snowplow/wiki/Developer-FAQ">Developer FAQ</a><br>
-</li>
-<li>
-<a href="Product-roadmap">Roadmap</a><br>
-</li>
+	<li>
+		<a href="Beytüllah-Yiğit">Beytüllah Yiğit</a><br>
+	</li>
+	<li>
+		<a href="Emre-Oral">Emre Oral</a><br>
+	</li>
+	<li>
+		<a href="Evren-Civelek">Evren Civelek</a><br>
+	</li>
+	<li>
+		<a href="Hamza-Öztürk">Hamza Öztürk</a><br>
+	</li>
+	<li>
+		<a href="Mahmut-Sami-Yağmur">Mahmut Sami Yağmur</a><br>
+	</li>
+	<li>
+		<a href="Mert-Even">Mert Even</a><br>
+	</li>
+	<li>
+		<a href="Oğuzhan-Karaçakır">Oğuzhan Karaçakır</a><br>
+	</li>
+	<li>
+		<a href="Rebecca-Hao">Rebecca Hao</a><br>
+	</li>
+	<li>
+		<a href="Sina-Andaç-Tan">Sina Andaç Tan</a><br>
+	</li>
+	<li>
+		<a href="Serpil-Kuzu">Serpil Kuzu</a><br>
+	</li>
 </ul>
 
 <p><strong>Thanks</strong></p>

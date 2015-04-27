@@ -157,6 +157,14 @@
 
 ## **Project Contributors** ##
 
-  * [Suzan Üsküdarlı](http://cmpe.boun.edu.tr/~uskudarli/)
-  * [Can Tunca](http://baam.boun.edu.tr/WiSe/doku.php/tunca)
-  * [Ahmet Alp Kindirlioglu](http://www.cmpe.boun.edu.tr/people/ahmet.alp.kindiroglu)
+<ul>
+	<li>
+		<a href="http://cmpe.boun.edu.tr/~uskudarli/">Suzan Üsküdarlı</a><br>
+	</li>
+	<li>
+		<a href="http://baam.boun.edu.tr/WiSe/doku.php/tunca">Can Tunca</a><br>
+	</li>
+	<li>
+		<a href="http://www.cmpe.boun.edu.tr/people/ahmet.alp.kindiroglu">Ahmet Alp Kindirlioglu</a><br>
+	</li>
+</ul>

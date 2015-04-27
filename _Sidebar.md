@@ -83,6 +83,23 @@
 	</li>
 </ul>
 
+<p><strong>Customer Meetings</strong></p>
+
+<ul>
+	<li>
+		<a href="Customer-Meeting-1-(March-3,-2015)">Customer Meeting 1 (March 3, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Customer-Meeting-2-(March-17,-2015)">Customer Meeting 2 (March 17, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Customer-Meeting-3-(March-18,-2015)">Customer Meeting 3 (March 18, 2015)</a><br>
+	</li>
+	<li>
+		<a href="Customer-Meeting-4-(March-25,-2015)">Customer Meeting 4 (March 25, 2015)</a><br>
+	</li>
+</ul>
+
 <p><strong>External resources</strong>  </p>
 
 <ul>

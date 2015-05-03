@@ -1,15 +1,14 @@
 # Date #
 
-29/03/2015 19:00
+_29/03/2015 19:00_
 
 
 # Participants #
-
   * Berk Dilek
   * Hamza Öztürk
 
-# What We Did? #
+# What We Did #
 
-  * We made a brief research about how to create a test cases.
+  * We briefly researched how to create test cases.
   * We created test cases.
   * Later, Hamza uploaded test case file to the project page.

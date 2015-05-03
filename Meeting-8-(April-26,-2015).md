@@ -1,13 +1,14 @@
-# Date #
+### Date ###
   * 26/04/2015 14:00 - 18:30
-# Paticipants #
 
-  * Berk Dilek
-  * Emre Oral
-  * Hamza Öztürk
-  * Mahmut Sami Yağmur
+### Participants ###
 
-# What We Did? #
+1. Berk Dilek
+1. Emre Oral
+1. Hamza Öztürk
+1. Mahmut Sami Yağmur
 
-  * Emre, Mahmut and I (Berk) worked on Project Plan. We discuss future works of the project and made a project plan using lecture notes.
-  * Hamza export our project to GitHub. He modified the GitHub page to make it look like Google Code page.
+### What We Did ###
+
+  * Emre, Mahmut and Berk worked on the Project Plan. We discussed the future of the project and made a project plan.
+  * Hamza exported our project to GitHub.

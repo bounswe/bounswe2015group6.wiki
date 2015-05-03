@@ -2,7 +2,7 @@
 
 _06.03.2015_, _17.00_
 
-# Participants #
+### Participants
 
   1. Rebecca Hao
   1. Mahmut Sami Yağmur

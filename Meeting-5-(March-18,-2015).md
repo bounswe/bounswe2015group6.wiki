@@ -12,15 +12,13 @@ _18.03.2015_, _14.00_
 
 # What We Did #
   * We discussed the modified version of the project.
-  * We thought how we can design the web page.
-  * We drawed the screenshots of the web page on the paper.
-  * We prepared Mockups.
-  * We added them to Google Code Page.
-
-
+  * We thought about how to design the web page.
+  * We drew screenshots of the web page on paper.
+  * We prepared mockups.
+  * We added the mockups to Google Code Page.
 
 # Action Items #
-No Action Item
+(none)
 
 # Location #
 North Campus Study Room

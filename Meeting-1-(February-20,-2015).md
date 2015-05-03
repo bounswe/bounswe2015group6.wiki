@@ -1,8 +1,7 @@
 ### 1st Meeting
-
 _20.02.2015_, _18.00_
 
-# Participants #
+### Participants
 
   1. Rebecca Hao
   1. Mahmut Sami Yağmur
@@ -15,7 +14,7 @@ _20.02.2015_, _18.00_
   1. Oğuzhan Karaçakır
   1. Serpil Kuzu
 
-# What We Did #
+### What We Did
 
   * We met each other
   * We selected our communicator: Hamza Öztürk
@@ -36,7 +35,7 @@ _20.02.2015_, _18.00_
       * Beytüllah Yiğit
   * We specified date and time for the next meeting: 19:00 Wednesday, 25/02/2015
 
-# Action Items #
+### Action Items
 
   * **Research**
     * **Action:** research your assigned topic for HW2
@@ -47,6 +46,6 @@ _20.02.2015_, _18.00_
     * **Deadline:** 19:00 Sunday, 22/02/2015
     * **Assigned to:** all team members
 
-# Location #
+### Location
 
 North Campus Study Room

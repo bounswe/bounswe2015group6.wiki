@@ -61,4 +61,4 @@ This wiki page will outline general knowledge about the domain, customers and us
       * Our system will be more interconnected instead of each post being very focused
 
 ## Similarities to Other Domains ##
-> The system is similar to other domains in that it is one of many attempts to collect and categorize large amounts of information. It has a similar user structure to other domains in that users can create accounts, follow other users, and view the past posts and profile information of other users.
+The system is similar to other domains in that it is one of many attempts to collect and categorize large amounts of information. It has a similar user structure to other domains in that users can create accounts, follow other users, and view the past posts and profile information of other users.

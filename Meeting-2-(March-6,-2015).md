@@ -1,8 +1,8 @@
-### 2nd Meeting
+# 2nd Meeting
 
 _06.03.2015_, _17.00_
 
-### Participants
+# Participants
 
   1. Rebecca Hao
   1. Mahmut Sami Yağmur
@@ -16,18 +16,18 @@ _06.03.2015_, _17.00_
   1. Serpil Kuzu
   1. Beytullah Yiğit
 
-### What We Did
+# What We Did
 
   * We started to write User Stories and Requirements parts of the Homework 3.
   * We decided to create a Google Document to update these parts and add Domain Analysis part. Therefore, we can change the context in this manner.
   * We planned to meet on March 8, 2015, 15.00 in order to discuss the modifications on Google Document.
 
-### Action Items
+# Action Items
   * **Review**
     * **Action:** review, edit and update Google Document
     * **Deadline:** 15.00 Sunday, 08/03/2015
     * **Assigned to:** all team members
 
-### Location
+# Location
 
 North Campus Study Room

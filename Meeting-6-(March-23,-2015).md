@@ -16,15 +16,13 @@ _23.03.2015_, _14.00_
   * Serpil Kuzu
 
 # What We Did #
-  * We discussed the uncertainties about the project.
-  * We thought how we can design the web page.
-  * We thought how we can change requirements and use cases.
-  * We thought how to make diagrams.
-
-
+  * We discussed the uncertainties of the project and redefined how we want the system to work.
+  * We redesigned the web and Android frontend.
+  * We thought about how we must change the requirements and use cases to reflect our redesigned system.
+  * We thought about how to make diagrams.
 
 # Action Items #
-No Action Item
+(none)
 
 # Location #
 Computer Engineering Student Lounge

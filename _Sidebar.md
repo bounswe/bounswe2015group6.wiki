@@ -150,3 +150,5 @@
 <p><strong><a href="Project-Plan">Project Plan</a></strong></p>
 
 <p><strong><a href="RAM">RAM</a></strong></p>
+
+<p><strong><a href="Documentation-of-Mathematical-Operations">Documentation of Mathematical Operations</a></strong></p>

@@ -114,6 +114,8 @@
 
 ## **<a href="RAM">RAM</a>** ##
 
+## **<a href="Documentation-of-Mathematical-Operations">Documentation of Mathematical Operations</a>** ##
+
 ## **Communicator** ##
 <ul>
 	<li>

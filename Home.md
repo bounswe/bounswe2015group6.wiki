@@ -116,6 +116,8 @@
 
 ## **<a href="Documentation-of-Mathematical-Operations">Documentation of Mathematical Operations</a>** ##
 
+## **<a href="Activity-Diagrams">Activity Diagrams</a>** ##
+
 ## **Communicator** ##
 <ul>
 	<li>

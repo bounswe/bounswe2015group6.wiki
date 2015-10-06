@@ -157,6 +157,9 @@
 	<li>
 		<a href="Hamza-Öztürk">Hamza Öztürk</a><br>
 	</li>
+        <li>
+		<a href="H. Barış Özmen">H. Barış Özmen</a><br>
+	</li>
 	<li>
 		<a href="Mahmut-Sami-Yağmur">Mahmut Sami Yağmur</a><br>
 	</li>

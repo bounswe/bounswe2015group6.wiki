@@ -13,7 +13,7 @@ The usage of graph to visualize out relations will be definite after Hamza and B
 Andaç Tan
 Emre Oral
 Evren Civelek
-Hamza Temel Can  Kandaz
+Hamza Temel Can Kandaz
 Hüseyin Barış Özmen
 Mahmut Sami Yağmur
 Oğuzhan Karaçakır

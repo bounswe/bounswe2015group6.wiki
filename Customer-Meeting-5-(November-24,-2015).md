@@ -1,6 +1,6 @@
-Talked about Semantic Tagging 
-Backend problems were examined
-General evaluation of the project was made
+1. Talked about Semantic Tagging 
+2. Backend problems were examined
+3. General evaluation of the project was made
 
 
 **Participants**

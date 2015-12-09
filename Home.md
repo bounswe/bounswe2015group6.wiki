@@ -61,7 +61,7 @@
 		<a href="Customer-Meeting-5-(November-24,-2015)">Customer Meeting 5 (November 24, 2015)</a><br>
 	</li>
 <li>
-		<a href="Customer-Meeting-6-(November-24,-2015)">Customer Meeting 6 (November 24, 2015)</a><br>
+		<a href="Customer-Meeting-6-(December-1,-2015)">Customer Meeting 6 (December 1, 2015)</a><br>
 	</li>
 </ul>
 

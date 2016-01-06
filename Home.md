@@ -1,5 +1,6 @@
 # **Boun SWE 2015 CMPE 352 Group #6** #
-
+## Project Description HodgePodge ##
+#Connections of a topic is not restricted with your aspect. Hodgepodge is an application that you can meet others who has common topics with you. You can subscript topics and discover points of a topic that you do not know. Thanks to Hodgepodge, you can discover new points and lose yourself in an advanture.#
 
 ## **Web Server Controller** ##
 <a href = 'http://ec2-54-68-47-54.us-west-2.compute.amazonaws.com:8080/WebApp/'>Check out the web application</a>

@@ -5,33 +5,13 @@ Connections of a topic is not restricted with your aspect. Hodgepodge is an appl
 ## **Web Server Controller** ##
 <a href = 'http://ec2-54-68-47-54.us-west-2.compute.amazonaws.com:8080/WebApp/'>Check out the web application</a>
 
+## **<a href="Project-Plan">Project Plan</a>** ##
+
+## **<a href="Test-Cases">Test Cases</a>** ##
+
 ## **Meeting Notes** ##
 
 <ul>
-	<li>
-		<a href="Meeting-1-(February-20,-2015)">Meeting 1 (February 20, 2015)</a><br>
-	</li>
-	<li>
-		<a href="Meeting-2-(March-6,-2015)">Meeting 2 (March 6, 2015)</a><br>
-	</li>
-	<li>
-		<a href="Meeting-3-(March-8,-2015)">Meeting 3 (March 8, 2015)</a><br>
-	</li>
-	<li>
-		<a href="Meeting-4-(March-13,-2015)">Meeting 4 (March 13, 2015)</a><br>
-	</li>
-	<li>
-		<a href="Meeting-5-(March-18,-2015)">Meeting 5 (March 18, 2015)</a><br>
-	</li>
-	<li>
-		<a href="Meeting-6-(March-23,-2015)">Meeting 6 (March 23, 2015)</a><br>
-	</li>
-	<li>
-		<a href="Meeting-7-(March-29,-2015)">Meeting 7 (March 29, 2015)</a><br>
-	</li>
-	<li>
-		<a href="Meeting-8-(April-26,-2015)">Meeting 8 (April 26, 2015)</a><br>
-	</li>
 	<li>
 		<a href="Meeting-9-(September-3,-2015)">Meeting 9 (September 3, 2015)</a><br>
 	</li>
@@ -47,18 +27,6 @@ Connections of a topic is not restricted with your aspect. Hodgepodge is an appl
 
 <ul>
 	<li>
-		<a href="Customer-Meeting-1-(March-3,-2015)">Customer Meeting 1 (March 3, 2015)</a><br>
-	</li>
-	<li>
-		<a href="Customer-Meeting-2-(March-17,-2015)">Customer Meeting 2 (March 17, 2015)</a><br>
-	</li>
-	<li>
-		<a href="Customer-Meeting-3-(March-18,-2015)">Customer Meeting 3 (March 18, 2015)</a><br>
-	</li>
-	<li>
-		<a href="Customer-Meeting-4-(March-25,-2015)">Customer Meeting 4 (March 25, 2015)</a><br>
-	</li>
-        <li>
 		<a href="Customer-Meeting-5-(November-24,-2015)">Customer Meeting 5 (November 24, 2015)</a><br>
 	</li>
 <li>
@@ -125,10 +93,6 @@ Connections of a topic is not restricted with your aspect. Hodgepodge is an appl
 		<a href="Building-Android-Application">Building Android Application</a><br>
 	</li>
 </ul>
-
-## **<a href="Test-Cases">Test Cases</a>** ##
-
-## **<a href="Project-Plan">Project Plan</a>** ##
 
 ## **<a href="RAM">RAM</a>** ##
 

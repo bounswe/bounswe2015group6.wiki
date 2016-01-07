@@ -40,63 +40,54 @@ The system is a web and Android crowdsourcing application that collects user-cre
     * **1.1.1 The system shall require new users to fill a signup form and submit it.**
       * 1.1.1.1 All users shall enter a unique username.
       * 1.1.1.2 All users shall enter a password.
-      * 1.1.1.3 All users shall give extra optional information about themselves if they desire.
-      * 1.1.1.4 The system shall send an activation link to the given e-mail address.
-      * 1.1.1.5 Users shall be required to click to activation link to activate his/her account.
     * **1.1.2 The registered users shall sign into the system with their username and password.**
       * 1.1.2.1 There shall be a feature to retrieve lost/forgotten passwords.
-      * 1.1.2.2 The logged in users shall be able to update personal data on their profile.
-      * 1.1.2.3 The registered users shall have options for privacy and security.
     * **1.1.3 All users shall be able to view the topics and their contents without logging in.**
-      * 1.1.3.1 All users shall be able to view profile of any registered user if the user’ privacy settings include profile views.
+      * 1.1.3.1 All users shall be able to view profile of any registered user but can't see the details.
+      * 1.1.3.2 All users shall be able to view topics on its own page when he/she searchs that topic on system.
+      * 1.1.3.3 All users shall be able to view posts of any topic when he/she click on that topic on homepage.
     * **1.1.4 The logged in user shall be able to create topics.**
       * 1.1.4.1 The system shall inform the user about similar topics to prevent duplicates.
-      * 1.1.4.2 The logged in user shall be able to tag topics semantically.
-      * 1.1.4.3 The logged in user shall be able to delete a tag from a topic which added by him/herself.
+      * 1.1.4.2 The logged in user shall be able to add group name to topics when he/she creating it.
+      * 1.1.4.3 The logged in user shall be able to tag topics semantically when he/she creating it..
       * 1.1.4.4 The logged in user shall be able to connect (link) two topics if he/she thinks they are related enough.
-      * 1.1.4.5 The logged in user shall be able to see additional topics which is linked when he/she picks any topic.
     * **1.1.5 The logged in user shall be able to create posts for any topic.**
       * 1.1.5.1 The logged in user shall be able to contribute any topic by creating a new post and adding information to it.
       * 1.1.5.2 The logged in user shall be able to edit his/her posts.
       * 1.1.5.3 The logged in user shall be able to tag his/her posts.
-      * 1.1.5.4 The logged in user shall be able to delete any tag from his/her posts.
-      * 1.1.5.5 The system shall add tags of a post to topic which includes the post if rating of the post is high enough.
-      * 1.1.5.6 All users shall be able to see author of any post.
-    * **1.1.6 The logged in user shall be able to create comments for any post.**
-      * 1.1.6.1 The logged in user shall be able to contribute any post by creating a new comment and adding information to it.
-      * 1.1.6.2 The logged in user shall be able to edit his/her comments.
-      * 1.1.6.3 All users shall be able to see author of any comment.
-    * **1.1.7 The system shall be able to provide a follow/unfollow mechanism.**
-      * 1.1.7.1 Users shall receive notifications about posts which are added or updated by users they follow.
-      * 1.1.7.2 The logged in user shall be able to unfollow a user whom he/she follow.
-      * 1.1.7.3 Users shall receive notifications about posts which are added or updated to a topic they follow.
-      * 1.1.7.4 The logged in user shall be able to unfollow a topic which he/she follow.
-    * **1.1.8 The system shall provide a rating mechanism.**
-      * 1.1.8.1 The logged in user shall be able to rate any post.
-      * 1.1.8.2 The logged in user shall be able to rate any comment.
-      * 1.1.8.3 The system shall order posts in a topic according to their ratings.
-      * 1.1.8.4 The system shall order comments of a post according to their ratings.
-      * 1.1.8.5 The system shall be able to calculate a user’s rating by considering his/her content’s ratings.
-      * 1.1.8.6 All users shall be able to see the rating of any post.
-      * 1.1.8.7 All users shall be able to see the rating of any comment.
-      * 1.1.8.8 All users shall be able to see the rating of any user.
-    * **1.1.9 The system shall be searchable.**
-      * 1.1.9.1 All users shall be able to explore topics by searching tags or key words.
-      * 1.1.9.2 All users shall be able to search other users according to username.
-      * 1.1.9.3 The system shall return results which are semantically linked with what the user searches.
-      * 1.1.9.4 The system shall order the results according to their ratings.
-    * **1.1.10 The system gives recommendation to users.**
-      * 1.1.10.1 The system shall give recommendations about similar topics when topic search found no results.
-      * 1.1.10.2 The system shall give recommendations about close spelling options when username search found no results.
-    * **1.1.11 The system shall provide a reference system.**
-      * 1.1.11.1 The logged in user shall be able to provide internal and external links on his/her posts and comments.
-      * 1.1.11.2 The logged in user shall be able to share his/her posts on social media.
-    * **1.1.12 The system shall provide a report mechanism to prevent inappropriate posts and comments.**
-      * 1.1.12.1 The logged in user shall be able to report posts which lack quality or not related to the topics they are linked.
-      * 1.1.12.2 The logged in user shall be able to report comments which lack quality or not related to the topics and posts they are linked.
-      * 1.1.12.3 The administrator shall be able to delete reported posts.
-      * 1.1.12.4 The administrator shall be able to delete reported comments.
-      * 1.1.12.5 The administrator shall be able to ban a user who owns reported posts and/or comments.
+      * 1.1.5.4 The system should add tags to a post to when user want to add it.
+      * 1.1.5.5 All users shall be able to see author of any post.
+    * **1.1.6 The system shall be able to provide a follow/unfollow mechanism.**
+      * 1.1.6.1 Users shall receive notifications about posts which are added or updated by users they follow.
+      * 1.1.6.2 The logged in user shall be able to unfollow a user whom he/she follow.
+      * 1.1.6.3 Users shall receive notifications about posts which are added or updated to a topic they follow.
+      * 1.1.6.4 The logged in user shall be able to unfollow a topic which he/she follow.
+      * 1.1.6.5 System should show the news feeds of any logged in user on news feed of that user.
+    * **1.1.7 The system shall provide a rating mechanism.**
+      * 1.1.7.1 The logged in user shall be able to rate any post.
+      * 1.1.7.2 The system shall order posts in a topic according to their ratings.
+      * 1.1.7.3 The system shall be able to calculate a post’s rating by considering counting upvotes and downvotes ratings.
+      * 1.1.7.4 All users shall be able to see the rating of any post.
+    * **1.1.8 The system shall be searchable.**
+      * 1.1.8.1 All users shall be able to explore topics by searching tags or key words.
+      * 1.1.8.2 All users shall be able to search other users according to username.
+      * 1.1.8.3 The system shall return results which are semantically linked with what the user searches.
+      * 1.1.8.4 The system shall order the results according to their ratings.
+    * **1.1.9 The system gives recommendation to users.**
+      * 1.1.9.1 The system shall give recommendations about similar topics when topic search found no results.
+      * 1.1.9.2 The system shall give recommendations about close spelling options when username search found no results.
+    * **1.1.10 The system shall provide a reference system.**
+      * 1.1.10.1 The logged in user shall be able to provide internal and external links on his/her posts.
+    * **1.1.11 Users shall be able to use a full screen graph view.**
+      * 1.1.11.1 All users shall be able to view topics and relation on full screen graph view.
+      * 1.1.11.2 All users shall be able to view posts of any topic on full screen graph view.
+      * 1.1.11.3 All users shall be able to view type of connection of any relation on full screen graph view.
+      * 1.1.11.4 All users shall be able to view group name of any topic on full screen graph view when he/she clicks on the topic.
+      * 1.1.11.5 All users shall be able to click on a topic on full screen graph view.
+      * 1.1.11.6 All users shall be able to view details and posts of a topic when he/she clicks on a topic on full screen graph view.
+      * 1.1.11.7 The logged in user shall be able to create a topic on full screen graph view.
+      * 1.1.11.8 The logged in user shall be able to create a relation between two topics on full screen graph view.
+      * 1.1.11.9 The system should update the size of a topic on graph according to number of posts inside that topic on full screen graph view.
   * **1.2 Non-Functional Requirements:**
     * **1.2.1 The system shall operate in a secure manner.**
       * 1.2.1.1 Confidential user information, such as passwords or telephone number, shall be hidden.
@@ -120,3 +111,5 @@ The system is a web and Android crowdsourcing application that collects user-cre
   * **2.2 Non-Functional Requirements:**
     * **2.2.1 The mobile application shall be run on the Android platform.**
     * **2.2.2 The mobile application shall be implemented using Java language.**
+    * **2.2.3 The mobile application shall be compatible with minimum API level 11.**
+  
